@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oertel-counterexample-lean
 
 Standalone, zero-import Lean `4.37.1` formalization of the exact rational/combinatorial core of `arXiv:2612.36253` (Hongyu Cheng and Phillip Kerger, *"A counterexample to Oertel's conjecture on mixed-integer centerpoints"*, December 22, 2026).
